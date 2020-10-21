@@ -12,6 +12,8 @@
 # Sujets publicité
 
 # Sujets backend
+* présentations de nos projets open-source
+* tour d'horizon des technos AWS qu'on utilise (pourquoi, comment, etc.)
 
 # Sujets QA
 
