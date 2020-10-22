@@ -2,21 +2,29 @@
 * la gestion du SEO sur mytf1
 
 # Sujets web
+* présentation de l'équipe
 
 # Sujets apps
+* présentation de l'équipe
 
 # Sujets iptv
+* présentation de l'équipe
 
 # Sujets player
+* présentation de l'équipe
 
 # Sujets publicité
+* présentation de l'équipe
 
 # Sujets vidéo
+* présentation de l'équipe
 
 # Sujets backend
 * présentations de nos projets open-source
 * tour d'horizon des technos AWS qu'on utilise (pourquoi, comment, etc.)
 
 # Sujets QA
+* présentation de l'équipe
 
 # Sujets infra/ops
+* présentation de l'équipe
