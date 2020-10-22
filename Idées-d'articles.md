@@ -1,4 +1,6 @@
 # Sujets généraux
+* ~article de lancement~
+* ~tour d'horizon technique~
 * la gestion du SEO sur mytf1
 
 # Sujets web
@@ -20,6 +22,7 @@
 * présentation de l'équipe
 
 # Sujets backend
+* ~présentation de l'équipe~
 * présentations de nos projets open-source
 * tour d'horizon des technos AWS qu'on utilise (pourquoi, comment, etc.)
 
