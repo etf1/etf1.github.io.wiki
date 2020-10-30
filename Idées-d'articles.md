@@ -20,6 +20,7 @@
 
 # Sujets vidéo
 * présentation de l'équipe
+* ~introduction du sujet vidéo~
 
 # Sujets backend
 * ~présentation de l'équipe~
