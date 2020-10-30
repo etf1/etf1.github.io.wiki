@@ -23,6 +23,7 @@
 
 # Sujets backend
 * ~présentation de l'équipe~
+* ~persisted queries~
 * présentations de nos projets open-source
 * tour d'horizon des technos AWS qu'on utilise (pourquoi, comment, etc.)
 
