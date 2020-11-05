@@ -28,6 +28,9 @@
 * présentations de nos projets open-source
 * tour d'horizon des technos AWS qu'on utilise (pourquoi, comment, etc.)
 
+# Sujets payants/tfoumax
+* présentation de l'équipe
+
 # Sujets QA
 * présentation de l'équipe
 
