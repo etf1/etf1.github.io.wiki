@@ -25,8 +25,10 @@
 # Sujets backend
 * ~présentation de l'équipe~
 * ~persisted queries~
+* migration vers Kafka (en cours par @eko)
 * présentations de nos projets open-source
 * tour d'horizon des technos AWS qu'on utilise (pourquoi, comment, etc.)
+* gestion des données temporelles dans Redis (timeslots)
 
 # Sujets payants/tfoumax
 * présentation de l'équipe
